@@ -27,7 +27,6 @@ Private for now: **Kalshi 15M**, a live systematic trading system on Kalshi's 15
 <!--START_SECTION:activity-->
 - Nov 30: released [Full raw data, Sep 30 to Nov 27, 2026](https://github.com/skylerlchan/princeton-on-time/releases/tag/data-2026-11-27) in [skylerlchan/princeton-on-time](https://github.com/skylerlchan/princeton-on-time)
 - Nov 16: pushed to [skylerlchan/princeton-on-time](https://github.com/skylerlchan/princeton-on-time)
-- Oct 31: pushed to [skylerlchan/alohamini-teleop](https://github.com/skylerlchan/alohamini-teleop)
 <!--END_SECTION:activity-->
 
 ## Elsewhere
