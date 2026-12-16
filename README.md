@@ -29,7 +29,6 @@ Private for now: **Kalshi 15M**, a live systematic trading system on Kalshi's 15
 - Dec 8: made [skylerlchan/ai-race-sim](https://github.com/skylerlchan/ai-race-sim) public
 - Dec 4: pushed to [skylerlchan/claude-code-wrapped](https://github.com/skylerlchan/claude-code-wrapped)
 - Nov 30: released [Full raw data, Sep 30 to Nov 27, 2026](https://github.com/skylerlchan/princeton-on-time/releases/tag/data-2026-11-27) in [skylerlchan/princeton-on-time](https://github.com/skylerlchan/princeton-on-time)
-- Nov 16: pushed to [skylerlchan/princeton-on-time](https://github.com/skylerlchan/princeton-on-time)
 <!--END_SECTION:activity-->
 
 ## Elsewhere
