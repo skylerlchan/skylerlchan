@@ -25,6 +25,7 @@ Private for now: **Kalshi 15M**, a live systematic trading system on Kalshi's 15
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- Dec 26: pushed to [skylerlchan/personal_website](https://github.com/skylerlchan/personal_website)
 - Dec 25: pushed to [skylerlchan/personal_website](https://github.com/skylerlchan/personal_website)
 - Dec 24: pushed to [skylerlchan/personal_website](https://github.com/skylerlchan/personal_website)
 - Dec 23: pushed to [gulpyai/gulpy](https://github.com/gulpyai/gulpy)
